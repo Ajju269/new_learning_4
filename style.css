@@ -213,6 +213,7 @@ ion-icon
   width: 100%;
   border-collapse: collapse;
   
+  
 }
 .bgt
 {
@@ -253,8 +254,9 @@ ion-icon
     padding-left: 180px;
 }
 .total-box {
+    margin-top: 5px;
     width: 290px;
-    padding-top: 0px;
+    /* padding-top: 0px; */
   /* padding: 5px; */
     border-top: 1px solid rgb(179, 175, 175);
   font-weight: bold;
