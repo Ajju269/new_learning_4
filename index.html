@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-4</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <header class="head">
+        <div class="nav">
+            <img src="image/log.png" alt="Clean">
+        </div>
+        <div class="nav list">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+        </div>
+        <div class="nav user">
+            Username
+        </div>
+    </header>
+    <section class="hero">
+          <div class="main">
+        <div class="left">
+            <h1>
+                Revitalize Your
+                <br>
+                Clothes With Expert
+                  </h1>
+                <h1 style="color: rgb(2, 179, 248);">Laundry Services!</h1>
+            <p>
+                From premium dry cleaning to swift wash and fold,we deliver care and convenience.Schedule a pick up
+                and rediscover the freshness of your clothes today!
+            </p>
+            <button id="gotoservices"><ion-icon name="storefront-outline"></ion-icon> Book a Service Today</button>
+        </div>
+        <div class="right">
+            <img src="image/img.png" alt="clean">
+        </div>
+    </div>
+    </section>
+  <section class="achievements">
+        <div class="acmh">
+            <h1>Our Achivements</h1>
+        </div>
+        <div class="acmg">
+              <div class="acm">
+            <h2>
+                20+
+            </h2>
+            <p>Laundry Services</p>
+        </div>
+        <div class="acm">
+            <h2>
+                500+
+            </h2>
+            <p>Happy Customers</p>
+        </div>
+        <div class="acm ">
+            <h2>
+                2+ Yrs
+            </h2>
+            <p>Experience</p>
+        </div>
+        </div>
+  </section>
+  <section class="Services" id="serv">
+    <div class="servl">
+        <h1>Our Services</h1>
+        <p>Click on the Add item Button to Add The Services to Your Cart</p>
+    <div style="border:1.5px solid rgb(225, 225, 225); margin-top:20px; margin-bottom: 20px; "></div>
+    <div class="servs">
+        <div>
+            <table style="border-bottom: 1.5px solid rgb(225, 225, 225); padding-bottom:20px; margin-bottom: 20px;">
+                <tr>
+                    <td><img src="image/dc.png"  alt="@"> Dry Cleaning</td>
+                    <td><div class="rate"><img src="image/rupee.png" alt="">200.00</div></td>
+                    <td> <button class="but" for="dc" data-name="Dry Cleaning" data-price="200.00"><span class="text" >Add item </span> <ion-icon name="add-circle-outline"></ion-icon></button></td>
+                </tr>
+                <tr>
+                    <td><img src="image/cd.png" alt="@" > Wash & Fold </td>
+                    <td><div class="rate"><img src="image/rupee.png" alt="">100.00</div></td>
+                    <td> <button class="but" for="dc" data-name="Wash & Fold" data-price="100.00"><span class="text">Add item </span> <ion-icon name="add-circle-outline"></ion-icon></button></td>
+                </tr>
+                <tr>
+                    <td><img src="image/iron.png" alt="@" >Ironing </td>
+                    <td><div class="rate"><img src="image/rupee.png" alt="">30.00</div></td>
+                   <td> <button class="but" for="dc" data-name="Ironing" data-price="30.00"><span class="text">Add item </span> <ion-icon name="add-circle-outline"></ion-icon></button></td>
+                </tr>
+                <tr>
+                    <td><img src="image/stain-remover.png" alt="@" > Strain Removing </td>
+                    <td><div class="rate"><img src="image/rupee.png" alt="">500.00</div></td>
+                   <td> <button class="but" data-name="Strain Removing" data-price="500"><span class="text">Add item </span> <ion-icon name="add-circle-outline"></ion-icon></button></td>
+                </tr>
+                <tr>
+                    <td><img src="image/spray.png" alt="@" > Leather & Suede Cleaning</td>
+                    <td><div class="rate"><img src="image/rupee.png" alt="">999.00</div></td>
+                    <td> <button class="but" for="dc" data-name="Leather & Suede Cleaning" data-price="999.00"><span class="text">Add item </span> <ion-icon name="add-circle-outline"></ion-icon></button></td>
+                </tr>
+                <tr>
+                    <td><img src="image/wedding.png" alt="@" >Wedding Dress Cleaning</td>
+                    <td><div class="rate"><img src="image/rupee.png" alt="">2800.00</div></td>
+                    <td> <button class="but" for="dc" data-name="Wedding Dress Cleaning" data-price="2800.00"><span class="text">Add item </span> <ion-icon name="add-circle-outline"></ion-icon></button></td>
+                </tr>
+            </table>
+              <span style="color: skyblue;"> <ion-icon name="alert-circle-outline"></ion-icon> Add items to see them in cart</span>
+        </div>
+    
+    </div>
+    </div>
+    <div class="servr">
+        <div class="mer">
+                   <h3 style="text-align: left;">Added Items</h3>
+<div class="cart-box" >
+  <table class="cart-table"  >
+    <thead style="border-radius: 10px; background-color: #bdbfc4; border: 10px;">
+      <tr >
+        <th style="border-bottom-left-radius: 8px; border-top-left-radius: 8px;">S.No</th>
+        <th>Service Name</th>
+        <th class="price" style="border-bottom-right-radius: 8px; border-top-right-radius: 8px;">Price</th>
+      </tr>
+    </thead>
+    <tbody id="addedItems"> 
+         <tr id="emptyRow">
+      <td colspan="3" rowspan="3"  class="empty-cell">
+         <ion-icon name="alert-circle-outline"></ion-icon>
+        <p>Add items to see them here</p>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+</div>
+ <div class="total-box">
+    Total: <span id="total">0.00</span>
+  </div>
+        </div>
+ 
+    <div class="book">
+        <h3>Book now</h3>
+        <form action="" novalidate>
+            <label for="name">
+                Full Name
+            </label><br>
+            <input type="text" placeholder="Enter Name" id="name" required>
+           <div class="spl">
+                <div>
+                     <label for="phn"  >Mobile number</label>
+            
+                    <input id="phn" type="tel" placeholder="Enter Mobile number" required></input>
+                </div>
+                <div>
+                    <label for="mail" >Email</label>
+            <input type="email" id="mail" placeholder="Enter email" required>
+                </div>
+           </div>
+           
+          <div id="formError" class="form-error">
+  <ion-icon name="alert-circle-outline"></ion-icon>
+  <span id="errorText"></span>
+</div>
+
+            
+            <button type="submit" id="sub">Book now</button>
+            <div id="successMsg" class="success-msg">
+  <ion-icon name="checkmark-circle-outline"></ion-icon>
+  <span>Message sent successfully</span>
+</div>
+
+        </form>
+
+    </div>
+</div>
+  </section>
+  <section class="quality">
+        <div class="qal">
+            <img src="image/washing-machine.png" alt="">
+            <h3>Premium Services</h3>
+            <p>Elevate your wardrobe with our meticulous dry cleaning,ensuring garments look and feel as good as new.</p>
+        </div>
+        <div class="qal">
+            <img src="image/24-hours-support.png" alt="">
+            <h3>Quick Support</h3>
+            <p>We're commited to providing prompt solutions to ensure your experience smooth and worry-free</p>
+        </div>
+        <div class="qal">
+            <img src="image/delivery.png" alt="">
+            <h3>Hassle free Delivery</h3>
+            <p>Enjoy seamless service with our convenient pickup and delivery options,tailored to your schedule.</p>
+        </div>
+        <div class="qal">
+            <img src="image/price-tag.png" alt="">
+            <h3>Affordable prices
+            </h3>
+            <p>Experience exceptional care without breaking the bank- our affordable prices make laundry days stress-free.</p>
+        </div>
+  </section>
+  <section class="news">
+    <div class="let1">
+        <h1>Subscribe to our <br> newsletter.</h1>
+    </div>
+    <div class="let">
+        <form action="">
+            <input type="text" name="" id="" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <br>
+            <button class="scribe" type="submit"> Subscribe</button>
+        </form>
+    </div>
+  </section>
+  <section class="fot">
+    <div class="log">
+        <img src="image/log.png" alt="">
+        <h4>About us</h4>
+        <p>We provide the best cleaning and washing Services.Where your clothes makes you feel too comfortable</p>
+    </div>
+    <div class="imp">
+        <h4>Important Links</h4>
+        <a href="#About us"> About us</a>
+        <a href="">Contact us</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Terms of use</a>
+        <a href="">Refund Policy</a>
+    </div>
+    <div class="con">
+        <h4>Contact </h4>
+        <p>freshclean@help.in</p>
+        <p>+91 91*** ***39</p>
+    </div>
+    <div class="fol">
+        <h4>Follow Us</h4>
+        <ion-icon name="logo-instagram"></ion-icon>
+        <ion-icon name="logo-whatsapp"></ion-icon>
+        <ion-icon name="logo-facebook"></ion-icon>
+        <ion-icon name="logo-youtube"></ion-icon>
+    </div>
+  </section>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function(){
+    emailjs.init("mASeyC1vaNSMCcEod");
+  })();
+</script>
+
+</body>
+</html> 
